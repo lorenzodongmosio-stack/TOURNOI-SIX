@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../FrmCompetition/FrmCompetition.csproj" Id="14c8cc56-d09a-4ed8-ba3e-41ec65add0aa" />
+  <Project Path="../tournoi/tournoi.csproj" />
+  <Project Path="TOURNOI SIX.csproj" />
+</Solution>

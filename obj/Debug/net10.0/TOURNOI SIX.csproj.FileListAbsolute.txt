@@ -1,0 +1,11 @@
+E:\BTS SIO\SEMESTRE 2\Dev.Appli Chabin\TOURNOI SIX\bin\Debug\net10.0\TOURNOI SIX.deps.json
+E:\BTS SIO\SEMESTRE 2\Dev.Appli Chabin\TOURNOI SIX\bin\Debug\net10.0\TOURNOI SIX.dll
+E:\BTS SIO\SEMESTRE 2\Dev.Appli Chabin\TOURNOI SIX\bin\Debug\net10.0\TOURNOI SIX.pdb
+E:\BTS SIO\SEMESTRE 2\Dev.Appli Chabin\TOURNOI SIX\obj\Debug\net10.0\TOURNOI SIX.GeneratedMSBuildEditorConfig.editorconfig
+E:\BTS SIO\SEMESTRE 2\Dev.Appli Chabin\TOURNOI SIX\obj\Debug\net10.0\TOURNOI SIX.AssemblyInfoInputs.cache
+E:\BTS SIO\SEMESTRE 2\Dev.Appli Chabin\TOURNOI SIX\obj\Debug\net10.0\TOURNOI SIX.AssemblyInfo.cs
+E:\BTS SIO\SEMESTRE 2\Dev.Appli Chabin\TOURNOI SIX\obj\Debug\net10.0\TOURNOI SIX.csproj.CoreCompileInputs.cache
+E:\BTS SIO\SEMESTRE 2\Dev.Appli Chabin\TOURNOI SIX\obj\Debug\net10.0\TOURNOI SIX.dll
+E:\BTS SIO\SEMESTRE 2\Dev.Appli Chabin\TOURNOI SIX\obj\Debug\net10.0\refint\TOURNOI SIX.dll
+E:\BTS SIO\SEMESTRE 2\Dev.Appli Chabin\TOURNOI SIX\obj\Debug\net10.0\TOURNOI SIX.pdb
+E:\BTS SIO\SEMESTRE 2\Dev.Appli Chabin\TOURNOI SIX\obj\Debug\net10.0\ref\TOURNOI SIX.dll
